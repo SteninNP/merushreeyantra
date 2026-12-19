@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MeruShreeYantra — Sacred Meru for Goddess Pooja</title>
+  <meta name="description" content="Choose a Meru Shree Yantra for Goddess Lakshmi and Tripura Sundari pooja. Brass, copper, sphatik, silver and panchdhatu, with every size and cost shown clearly." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Outfit:wght@300;400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.1/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+  <div class="lotus-field" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">श्री</span>
+      <span>
+        <strong>MeruShreeYantra</strong>
+        <small>For Goddess Pooja</small>
+      </span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#collection">Collection</a>
+      <a href="#choose">Choose Yours</a>
+      <a href="#pooja">Pooja Vidhi</a>
+      <a href="#stories">Stories</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="cartToggle" aria-label="Open cart">
+        <span>Cart</span>
+        <b id="cartCount">0</b>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">ॐ श्रीं महालक्ष्म्यै नमः</p>
+        <h1>The living Meru of the Goddess, raised in gold, copper and light.</h1>
+        <p class="lead">
+          Meru Shree Yantra is the Sri Chakra lifted into a sacred mountain, with the bindu at the peak.
+          Place it on your altar for Lakshmi and Tripura Sundari pooja, and choose the form, metal and size that belongs in your home.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="#collection">See varieties &amp; prices</a>
+          <a class="btn btn-ghost" href="#choose">Help me choose</a>
+        </div>
+        <ul class="hero-pills">
+          <li>Accurate sacred geometry</li>
+          <li>Energised on request</li>
+          <li>Pan-India delivery</li>
+        </ul>
+      </div>
+      <div class="hero-stage">
+        <div class="stage-halo"></div>
+        <canvas id="heroCanvas" aria-label="Rotating 3D Meru Shree Yantra"></canvas>
+        <div class="stage-caption">
+          <span id="heroMaterialLabel">Gold-plated Panchdhatu Meru</span>
+          <small>Drag to turn the Meru</small>
+        </div>
+        <div class="material-switch" id="heroMaterials" role="tablist" aria-label="Preview material"></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Why families choose us">
+      <article><strong>9</strong><span>Sacred tiers rising to the bindu</span></article>
+      <article><strong>6</strong><span>Materials for every altar and budget</span></article>
+      <article><strong>₹1,499</strong><span>Starting cost, shown before you buy</span></article>
+      <article><strong>7 days</strong><span>Easy replacement if the piece arrives damaged</span></article>
+    </section>
+
+    <section class="story" id="about">
+      <div class="section-head">
+        <p class="eyebrow">The Goddess in geometry</p>
+        <h2>Why a Meru belongs in Goddess pooja</h2>
+      </div>
+      <div class="story-grid">
+        <article class="story-card">
+          <div class="story-icon">△</div>
+          <h3>Sri Chakra of the Devi</h3>
+          <p>Nine interlocking triangles meet at the bindu. Four rise as Shiva, five descend as Shakti. In Sri Vidya this is the subtle body of Tripura Sundari, worshipped with Mahalakshmi in many homes.</p>
+        </article>
+        <article class="story-card">
+          <div class="story-icon">▲</div>
+          <h3>The Meru form</h3>
+          <p>When that diagram is raised, it becomes Mount Meru: a stepped pyramid you can keep on a dedicated altar. The eye climbs from the outer square to the peak, which is why families choose it for daily Goddess pooja.</p>
+        </article>
+        <article class="story-card">
+          <div class="story-icon">🪔</div>
+          <h3>A home for the lamp</h3>
+          <p>Keep the Meru clean, east or north facing, on a red or yellow cloth. Offer flowers, akshata and a ghee lamp on Fridays, and sit with the bindu during japa.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-head">
+        <p class="eyebrow">Choose your variety</p>
+        <h2>Every Meru, with its cost in the open</h2>
+        <p>Filter by metal, size or purpose. Open any piece to change the size and see the price update at once.</p>
+      </div>
+      <div class="filters" id="filters">
+        <div class="filter-group" data-filter="material">
+          <button class="chip active" data-value="all">All metals</button>
+          <button class="chip" data-value="brass">Brass</button>
+          <button class="chip" data-value="copper">Copper</button>
+          <button class="chip" data-value="panchdhatu">Gold-plated</button>
+          <button class="chip" data-value="sphatik">Sphatik</button>
+          <button class="chip" data-value="silver">Silver</button>
+          <button class="chip" data-value="chandan">Red Chandan</button>
+        </div>
+        <div class="filter-group" data-filter="use">
+          <button class="chip active" data-value="all">All altars</button>
+          <button class="chip" data-value="home">Home mandir</button>
+          <button class="chip" data-value="office">Office / shop</button>
+          <button class="chip" data-value="temple">Temple</button>
+          <button class="chip" data-value="gift">Gift</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="chooser" id="choose">
+      <div class="section-head">
+        <p class="eyebrow">A gentle guide</p>
+        <h2>Tell us your altar. We will show the Meru and the cost.</h2>
+      </div>
+      <div class="chooser-panel">
+        <div class="chooser-steps" id="chooserSteps">
+          <p class="chooser-q">Where will the Goddess sit?</p>
+          <div class="choice-row" data-step="place">
+            <button data-value="home">Home pooja room</button>
+            <button data-value="office">Office or shop</button>
+            <button data-value="temple">Temple or large hall</button>
+            <button data-value="gift">A sacred gift</button>
+          </div>
+        </div>
+        <aside class="chooser-result" id="chooserResult">
+          <p>Answer one question and a recommended Meru with its price will appear here.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="pooja" id="pooja">
+      <div class="section-head">
+        <p class="eyebrow">Simple and sincere</p>
+        <h2>How to worship the Meru at home</h2>
+      </div>
+      <ol class="pooja-steps">
+        <li>
+          <span>01</span>
+          <h3>Prepare the seat</h3>
+          <p>Place the Meru on a clean wooden peetha or red cloth, facing east or north. Keep space around the peak so the lamp light can rise.</p>
+        </li>
+        <li>
+          <span>02</span>
+          <h3>Awaken with water and flowers</h3>
+          <p>Sprinkle Gangajal, offer akshata, kumkum and a fresh flower at the base. Light a ghee diya and incense.</p>
+        </li>
+        <li>
+          <span>03</span>
+          <h3>Japa at the bindu</h3>
+          <p>On Friday, or on your chosen day, chant ॐ श्रीं महालक्ष्म्यै नमः or the Shreem beeja 108 times while looking gently at the peak.</p>
+        </li>
+        <li>
+          <span>04</span>
+          <h3>Keep it undisturbed</h3>
+          <p>A Meru asks for a permanent seat. Dust it softly, and clean metal with lemon or tamarind when it darkens.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="stories" id="stories">
+      <div class="section-head">
+        <p class="eyebrow">From family altars</p>
+        <h2>What devotees notice first</h2>
+      </div>
+      <div class="story-cards" id="reviewGrid"></div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="section-head">
+        <p class="eyebrow">Clear answers</p>
+        <h2>Before you bring the Meru home</h2>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </section>
+
+    <section class="closing">
+      <div>
+        <p class="eyebrow">Bring the Goddess a seat of gold and light</p>
+        <h2>Choose the Meru. See the cost. Place it with love.</h2>
+        <a class="btn btn-gold" href="#collection">Browse the collection</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>MeruShreeYantra</strong>
+      <p>Sacred Meru for Goddess pooja. Prices include GST. Free shipping above ₹1,999.</p>
+    </div>
+    <div>
+      <p>Care: keep dry, dust softly, clean metal with lemon.</p>
+      <p>Support: care@merushreeyantra.in</p>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Your altar bag</h2>
+      <button class="icon-btn" id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <p>Subtotal <strong id="cartSubtotal">₹0</strong></p>
+      <p class="muted" id="cartShipNote">Free shipping above ₹1,999</p>
+      <button class="btn btn-gold" id="checkoutBtn">Place order</button>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <dialog class="product-dialog" id="productDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close">✕</button>
+    <div class="dialog-body" id="dialogBody"></div>
+  </dialog>
+
+  <dialog class="product-dialog checkout-dialog" id="checkoutDialog">
+    <button class="dialog-close" id="checkoutClose" aria-label="Close">✕</button>
+    <form id="checkoutForm" class="checkout-form">
+      <h2>Complete your offering</h2>
+      <p>This is a demo checkout. Share delivery details and we will confirm the order.</p>
+      <label>Full name <input name="name" required /></label>
+      <label>Phone <input name="phone" required inputmode="tel" /></label>
+      <label>Address <textarea name="address" required rows="3"></textarea></label>
+      <label class="check"><input type="checkbox" name="energise" /> Energise the Meru before dispatch (+ ₹251)</label>
+      <button class="btn btn-gold" type="submit">Confirm order</button>
+      <p class="form-success" id="orderSuccess" hidden></p>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
